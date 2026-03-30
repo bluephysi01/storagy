@@ -1,11 +1,11 @@
-# 🤖 Storagy AMR – ROS 2 자율주행 모바일 로봇 패키지
+# Storagy AMR – ROS 2 자율주행 모바일 로봇 패키지
 
-자율주행 모바일 로봇 **Storagy**의 ROS 2 워크스페이스 소스 패키지입니다.  
+자율주행 모바일 로봇 **Storagy**의 ROS 2 워크스페이스 소스 패키지입니다.
 SLAM, 자율주행(Navigation2), 모터 제어, ArUco 마커 도킹 등 AMR 구동에 필요한 전체 소프트웨어 스택을 포함합니다.
 
 ---
 
-## 📋 목차
+## 목차
 
 - [시스템 요구 사항](#-시스템-요구-사항)
 - [디렉토리 구조](#-디렉토리-구조)
@@ -23,7 +23,7 @@ SLAM, 자율주행(Navigation2), 모터 제어, ArUco 마커 도킹 등 AMR 구�
 
 ---
 
-## 🖥 시스템 요구 사항
+## 시스템 요구 사항
 
 | 항목 | 사양 |
 |------|------|
@@ -34,7 +34,7 @@ SLAM, 자율주행(Navigation2), 모터 제어, ArUco 마커 도킹 등 AMR 구�
 
 ---
 
-## 📁 디렉토리 구조
+## 디렉토리 구조
 
 ```
 storagy_src/
@@ -109,7 +109,7 @@ storagy_src/
 
 ---
 
-## 📦 패키지 설명
+## 패키지 설명
 
 ### 1. `storagy` – 로봇 디스크립션 & 런치 & 설정
 
@@ -213,7 +213,7 @@ AMCL 위치추정, 코스트맵, 글로벌/로컬 플래너, Behavior Tree 네�
 
 ---
 
-## 🔗 ROS 토픽 & TF 구조
+## ROS 토픽 & TF 구조
 
 ### 주요 토픽
 
@@ -248,7 +248,7 @@ map
 
 ---
 
-## 🚀 주요 런치 명령어
+## 주요 런치 명령어
 
 ### 전체 시스템 시작 (실제 로봇)
 
@@ -286,7 +286,7 @@ ros2 launch aruco_moving aruco_docking.launch.py \
 
 ---
 
-## ⚙ 설정 파일 가이드
+## 설정 파일 가이드
 
 | 파일 | 위치 | 설명 |
 |------|------|------|
@@ -298,7 +298,7 @@ ros2 launch aruco_moving aruco_docking.launch.py \
 
 ---
 
-## 🔧 하드웨어 구성
+## 하드웨어 구성
 
 | 구성 요소 | 사양 | 비고 |
 |----------|------|------|
@@ -310,7 +310,7 @@ ros2 launch aruco_moving aruco_docking.launch.py \
 
 ---
 
-## ⚠ 주의 사항
+## 주의 사항
 
 1. **시리얼 포트 권한**: 모터 드라이버 노드 실행 전 시리얼 포트 접근 권한이 필요합니다.
    ```bash
@@ -329,7 +329,7 @@ ros2 launch aruco_moving aruco_docking.launch.py \
 
 ---
 
-## 📄 라이선스
+## 라이선스
 
 - `storagy`, `motor_driver2`, `aruco_moving1`: 프로젝트 자체 라이선스
 - `OrbbecSDK_ROS2`: Apache License 2.0
